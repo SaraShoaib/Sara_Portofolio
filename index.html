@@ -129,13 +129,16 @@
   .skill-body p{ margin:0; color:var(--grey-dim); font-size:.95rem; max-width:50ch; }
 
   /* EDUCATION */
-  .edu-grid{ display:grid; grid-template-columns:1fr 1fr; gap:22px; max-width:900px; margin:0 auto; }
+  .edu-grid{ display:grid; grid-template-columns:repeat(auto-fit, minmax(240px,1fr)); gap:22px; max-width:960px; margin:0 auto; }
   .edu-card{
     background:var(--card); border:1px solid var(--card-border); border-radius:6px;
-    padding:30px 32px;
+    padding:30px 32px; display:block; text-decoration:none; color:inherit;
+    transition:border-color .2s ease, transform .2s ease;
   }
+  a.edu-card:hover{ border-color:var(--gold-line); transform:translateY(-3px); }
   .edu-card h3{ font-size:1.15rem; margin-bottom:10px; }
   .edu-card .org{ color:var(--grey-dim); font-size:.9rem; }
+  .edu-card .org-link{ color:var(--gold-dim); font-size:.8rem; margin-top:8px; display:inline-block; }
 
   /* SERVICES */
   .services-grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:1px; max-width:900px; margin:0 auto; background:transparent; border:1px solid var(--card-border); }
@@ -307,6 +310,11 @@
         <h3>Preliminary Master's Studies</h3>
         <div class="org">2020</div>
       </div>
+      <a class="edu-card" href="https://lnkd.in/emkanaEr" target="_blank" rel="noopener">
+        <h3>Forward Program</h3>
+        <div class="org">Completed — McKinsey.org, Dec 2026</div>
+        <div class="org-link">View credential →</div>
+      </a>
     </div>
   </section>
 
@@ -421,15 +429,16 @@
         </div>
       </a>
 
-      <a class="proj-card" href="https://drive.google.com/uc?export=download&id=1XlvCGcoLFa2Z81lTgdKs8Vv-y5rdFu3r" target="_blank" rel="noopener" onclick="return confirm('Download the IMDb Movies Analysis file (Power BI .pbix)?');">
-        <div class="proj-icon"><svg viewBox="0 0 24 24"><path d="M3 17l5-5 4 4 8-8"/><path d="M21 7v6h-6"/></svg></div>
+
+      <a class="proj-card" href="https://github.com/SaraShoaib/Sara_Portofolio/raw/refs/heads/main/Project%20Ad%20Pulse.pbix" target="_blank" rel="noopener" onclick="return confirm('Download the Ad Pulse Marketing Dashboard file (Power BI .pbix)?');">
+        <div class="proj-icon"><svg viewBox="0 0 24 24"><path d="M3 11l18-7-7 18-3-8-8-3z"/></svg></div>
         <div class="proj-body">
-          <span class="tag">POWER BI · FILM ANALYTICS</span>
-          <h3>IMDb Movies Analysis (1920–2022)</h3>
-          <p>Multi-page Power BI report exploring a century of IMDb movie data — KPI cards, trend and distribution charts (line, column, scatter, treemap), with a drill-through page for director-level detail.</p>
+          <span class="tag">POWER BI · MARKETING ANALYTICS</span>
+          <h3>Ad Pulse — Marketing Performance Dashboard</h3>
+          <p>Multi-page Power BI report analyzing ad campaigns across channels — executive overview, channel and campaign performance, customer journey &amp; attribution, trends over time, and a geo-mapped customer analysis — built on a modeled star schema with SQL views, plus a custom tooltip page.</p>
         </div>
         <div class="proj-footer">
-          <span class="status">Power BI · 3 pages · Drill-through</span>
+          <span class="status">Power BI · 8 pages</span>
           <span class="go">View project →</span>
         </div>
       </a>
